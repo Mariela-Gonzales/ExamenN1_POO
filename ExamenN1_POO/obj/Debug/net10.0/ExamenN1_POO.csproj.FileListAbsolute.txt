@@ -1,0 +1,9 @@
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.csproj.AssemblyReference.cache
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.AssemblyInfoInputs.cache
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.AssemblyInfo.cs
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.csproj.CoreCompileInputs.cache
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Mariela Gonzales\Desktop\projects\ExamenN01_POO\ExamenN1_POO\obj\Debug\net10.0\ExamenN1_POO.sourcelink.json
