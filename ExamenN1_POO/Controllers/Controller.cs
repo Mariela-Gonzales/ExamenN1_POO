@@ -3,7 +3,6 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Reflection;
-using System.Reflection.Metadata.Ecma335;
 using System.Threading.RateLimiting;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
@@ -19,7 +18,7 @@ namespace ExamenN1_POO.Controllers
         [HttpGet("/api/salud/imcpeso={peso}&altura={altura}")]
          public IActionResult Controller.IMC (int IMC)
         {
-            int IMC == int imcpeso /(altura*altura)
+            int IMC =  peso /(altura*altura)
         
             if (IMC < 18.5) 
                 return Ok ( new{Message="Bajo peso"});
@@ -63,10 +62,10 @@ namespace ExamenN1_POO.Controllers
         double K;
 
         {
-             CelsiusaFarenheit== (C × 9/5) + 32;
-             FarenheitaCelsius== (F - 32) × 5/9;
-             CelsiusaKelvin== C + 273.15;
-             KelvinaCelsius=== K- 273.15;
+             CelsiusaFarenheit= (C × 9/5) + 32;
+             FarenheitaCelsius=  (F - 32) × 5/9;
+             CelsiusaKelvin= C + 273.15;
+             KelvinaCelsius= K- 273.15;
         }
 
         return Ok(new { conversiones });
